@@ -103,3 +103,7 @@ Five integrated pick-and-place trials completed (5/5). Combined gesture accuracy
 pretrained MediaPipe vocabulary, 66.7% on the two custom geometric gestures). IK solve time reduced
 from 109.40 ms to 22.87 ms mean over 1,200 workspace poses. Kalman filtering reduced palm-position
 jitter by 53.4% at a cost of roughly 100 ms of lag.
+
+## Project website
+
+https://nyutandonrobgy60032026fallteam2.netlify.app/
