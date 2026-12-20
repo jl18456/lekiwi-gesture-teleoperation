@@ -7,7 +7,7 @@ MediaPipe extracts 21 landmarks per hand, and the two hands are assigned to two 
 LeKiwi mobile manipulator — the right hand drives the mobile base, the left hand drives the 6-DOF
 SO-101 arm and gripper. Commands are streamed over ROS 2.
 
-Team: Geraldine Pineda Vega, Jaili Lin, Jorge Chavez.
+Team: Geraldine Pineda Vega, Jiali Lin, Jorge Chavez.
 
 ---
 
